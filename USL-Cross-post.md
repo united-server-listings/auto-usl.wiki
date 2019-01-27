@@ -18,7 +18,7 @@ Servers that are submitted via the bot also use the USL Server Template:
 
 ## `usl.set`
 
-Currently, the `usl.set` command is used to set the category/topic of each channel. Each category corresponds to a channel on USL. Two topics can be on one channel.
+Currently, the `usl.set` command is used to set the category/topic of each channel. Each category corresponds to a channel on USL. Multiple topics can be on one channel.
 
 * `usl.set {topic} {channel}` - sets the category/topic of each channel.
   * example: `usl.set discussion #community-servers`
