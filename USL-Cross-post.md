@@ -43,6 +43,12 @@ Currently, the `usl.set` command is used to set the category/topic of each chann
 * <img src="https://cdn.discordapp.com/emojis/390351386304446464.png?v=1" width="20" height="20"> {topic-eu} - Lists European servers. 
 * *Icons from https://materialdesignicons.com/.*
 
+## `usl.check`
+
+The `usl.check` command lists all channels that have been set with a topic.
+
+![](https://i.imgur.com/lVoC5WY.png)
+
 ## `usl.submit` 
 * This command only works in Direct Messages!
 
