@@ -24,6 +24,9 @@ Currently, the `usl.set` command is used to set the category/topic of each chann
   * example: `usl.set discussion #community-servers`
   * example: `usl-set bot #topic-bot`
 
+* Example of a channel topic configured for the `topic-emotes` topic:
+![](https://i.imgur.com/mFpoOPX.png)
+
 ### **List of Topics:** 
 * <img src="https://cdn.discordapp.com/emojis/390351385989873674.png?v=1" width="20" height="20"> {topic-discussion} - Lists discussion/community servers.
 * <img src="https://cdn.discordapp.com/emojis/390351386115702784.png?v=1" width="20" height="20"> {topic-emotes} - Lists emote servers.
