@@ -25,3 +25,13 @@ Servers that are submitted via the bot also use the USL Server Template in listi
 * This command only works in Direct Messages!
 
 The `usl.submit` command allows users to submit a server via the USL Cross-post bot. Once successfully submitted, the submission is sent to a private channel in the main United Server Listings server to be approved. Once approved, it is sent to the respective channels in other servers. (a server submitted to the discussion topic would then be sent to whatever channel is set as the `{topic-discussion}` channel) **Servers submitted via this bot are checked by USL Invite Managers and must comply with the USL Server Policy.**
+
+## `usl.check <topic>` 
+* This command requires the `Administrator` permission and must be used in a server!
+
+The `usl.check` command will return a list of channels that have the `<topic>` in their topics (channel topic).
+
+## `usl.topic <topic>` `<channel>`
+* This command requires the `Administrator` permission and must be used in a server!
+
+The `usl.topic` command will set the `<topic>` of the given `<channel>`. If the given channel already has that topic, it will remove it. You may use `usl.topic list` for a list of topics.
