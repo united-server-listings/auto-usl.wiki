@@ -1,6 +1,6 @@
 ### ℹ️ About USL Cross-post
 
-**Note:** The USL Cross-post bot has a few things to be worked on, don't expect 100% perfection.
+**Note:** The USL Cross-post bot is not 100% finished. Do not expect 100% perfection.
 
 USL Cross-post is a bot intended for United Server Listings and other listing servers. It allows users to submit a server on one server, and have it appear on others via the USL Cross-post bot. Servers that are submitted via the bot are currently approved by USL Invite Managers. **Servers not submitted via the USL Cross-post bot will not show up in other servers.** 
 
