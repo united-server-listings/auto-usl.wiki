@@ -16,7 +16,7 @@ Servers that are submitted via the bot also use the USL Server Template in listi
 
 * Servers that are posted through USL Cross-post must comply with the **USL Server Policy**, which can be viewed [here](https://discord.gg/cZjehTs).
 
-# ⚙️ Commands
+# ⚙️ Public Commands
 
 * Example of a channel topic configured for the `topic-emotes` topic:
 ![](https://i.imgur.com/mFpoOPX.png)
@@ -35,3 +35,7 @@ The `usl.check` command will return a list of channels that have the `<topic>` i
 * This command requires the `Administrator` permission and must be used in a server!
 
 The `usl.topic` command will set the `<topic>` of the given `<channel>`. If the given channel already has that topic, it will remove it. You may use `usl.topic list` for a list of topics.
+
+## `usl.origin` 
+
+The `usl.origin` command sends you an invite to the main United Server Listings server.
